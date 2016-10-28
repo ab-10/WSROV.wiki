@@ -1,0 +1,1 @@
+When sending commands to and receiving data from the robot, we use a specific communications protocol, specifying the order in which characters are sent and should be expected.
