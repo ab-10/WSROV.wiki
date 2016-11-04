@@ -8,7 +8,7 @@ Commands sent from the `main` computer follow the format shown above. `Header` c
 ### Headers
 There are three types of `headers` that can be sent from `Main`:
 - 'T' followed by PWM values for all thrusters in microseconds
-- 'S' followed by two 'h' characters for humidity and two 't' characters for temperature, request the respective sensor readings.
+- 'S' followed by two 'h' characters for humidity or two 't' characters for temperature, requests the respective sensor readings.
 - 'A' followed by two 'm' or 's' characters, pings `Master` or `Slave` respectively. 
 
 ## Master Communication
