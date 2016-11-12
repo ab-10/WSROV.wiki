@@ -1,0 +1,2 @@
+#Arduino
+To be able to run the code, the DHT sensor library must be downloaded. To download the library go to the [Adfruit DHT Sensor Github page](https://github.com/adafruit/DHT-sensor-library). Clone the repository into the Arduino libraries folder and rename it to 'DHT'._Note:_ It is also required to clone the Adafruit unified sensor library.
